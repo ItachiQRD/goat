@@ -5,6 +5,8 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import LenisProvider from '@/components/LenisProvider'
 import CookieBanner from '@/components/CookieBanner'
+import StructuredData from '@/components/StructuredData'
+import Analytics from '@/components/Analytics'
 import { siteConfig } from '@/lib/siteConfig'
 
 const inter = Inter({ subsets: ['latin'] })
@@ -19,6 +21,9 @@ export const metadata: Metadata = {
   keywords: [...siteConfig.seo.keywords],
   authors: [{ name: siteConfig.brand.name }],
   creator: siteConfig.brand.name,
+  alternates: {
+    canonical: '/',
+  },
   openGraph: {
     type: 'website',
     locale: siteConfig.seo.locale,
@@ -62,6 +67,7 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <body className={inter.className}>
+        <StructuredData />
         <LenisProvider>
           <Header />
           <main>
@@ -70,6 +76,7 @@ export default function RootLayout({
           <Footer />
         </LenisProvider>
         <CookieBanner />
+        <Analytics />
       </body>
     </html>
   )

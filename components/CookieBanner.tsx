@@ -51,6 +51,9 @@ export default function CookieBanner() {
       timestamp: new Date().toISOString(),
     }
     writeConsent(consent)
+    window.dispatchEvent(
+      new CustomEvent('cookie-consent-changed', { detail: consent })
+    )
     setVisible(false)
     setShowDetails(false)
   }
@@ -146,9 +149,10 @@ export default function CookieBanner() {
                     Respect de votre vie privée
                   </h2>
                   <p id="cookie-desc" className="text-xs md:text-sm text-white/70 leading-relaxed">
-                    Ce site utilise des cookies nécessaires au fonctionnement. Aucun cookie
-                    d&apos;audience ni marketing n&apos;est activé pour le moment. Vous pouvez
-                    accepter, refuser ou personnaliser votre choix à tout moment.{' '}
+                    Ce site utilise des cookies nécessaires à son fonctionnement. Les cookies
+                    de mesure d&apos;audience et marketing ne sont activés qu&apos;avec votre
+                    accord. Vous pouvez accepter, refuser ou modifier votre choix à tout
+                    moment.{' '}
                     <Link
                       href="/politique-confidentialite"
                       className="underline underline-offset-2 hover:text-white transition-colors"

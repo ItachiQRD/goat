@@ -85,6 +85,23 @@ Le site peut être déployé sur :
 - **AWS Amplify**
 - Tout autre hébergeur supportant Node.js
 
+## 🔎 SEO & déploiement
+
+- **Domaine canonique** : `https://eq-dev.fr` (défini dans `lib/siteConfig.ts`,
+  surchargeable avec `NEXT_PUBLIC_SITE_URL`).
+- **Référencement** : canonicals par page, `sitemap.xml`, `robots.txt`, Open Graph,
+  données structurées (`WebSite`, `Person`, `ProfessionalService`, `Blog`,
+  `BlogPosting`, `FAQPage`, `BreadcrumbList`) et démos `/exemples` en `noindex`.
+- **Blog** : articles stockés dans `lib/blog.ts`, pages statiques générées dans
+  `app/blog/`. Ajouter un article = ajouter un objet dans `blogPosts`.
+- **Analytics** : GA4 chargé uniquement après consentement (voir
+  `components/Analytics.tsx`). Renseigner `NEXT_PUBLIC_GA_ID` dans l'environnement
+  de production pour l'activer.
+- **Contact** : renseigner les variables `SMTP_*` et `CONTACT_TO` (voir
+  `.env.example`), sinon l'API `/api/contact` répond 503.
+
+Variables d'environnement à définir sur Vercel : voir `.env.example`.
+
 ## 📄 Licence
 
 Ce projet est un portfolio personnel.

@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
   title: 'Conditions Générales de Vente',
+  alternates: { canonical: '/cgv' },
   description:
     "Conditions générales de vente : prestations, devis, paiement, délais, propriété intellectuelle, garanties.",
   robots: { index: true, follow: true },

@@ -5,6 +5,31 @@ import { motion } from 'framer-motion'
 import { Check, Clock, Users, Terminal, ArrowRight } from 'lucide-react'
 import ScrollReveal from '@/components/ScrollReveal'
 import GlowEffect from '@/components/GlowEffect'
+import JsonLd from '@/components/JsonLd'
+import { siteConfig } from '@/lib/siteConfig'
+
+const faq = [
+  {
+    question: 'Un devis est-il gratuit ?',
+    answer:
+      "Oui. L'estimation et l'échange de cadrage sont gratuits et sans engagement. Vous recevez ensuite un devis écrit avec le périmètre, le calendrier et le prix.",
+  },
+  {
+    question: 'Quel est le délai moyen pour un site vitrine ?',
+    answer:
+      "Comptez généralement entre 4 et 8 semaines, selon le nombre de pages et la disponibilité des contenus et des retours de validation.",
+  },
+  {
+    question: 'Puis-je payer en plusieurs fois ?',
+    answer:
+      "Oui. Les projets au forfait sont le plus souvent réglés en deux ou trois échéances : acompte à la commande, puis solde à la livraison.",
+  },
+  {
+    question: 'Les tarifs incluent-ils le référencement ?',
+    answer:
+      "L'optimisation SEO de base (structure, métadonnées, vitesse, données structurées) est incluse dans les projets. Un suivi SEO mensuel peut être ajouté séparément.",
+  },
+]
 
 const pricingModels = [
   {
@@ -134,6 +159,19 @@ export default function Tarification() {
   return (
     <div className="min-h-screen bg-transparent pt-32 pb-20 px-5 md:px-6 relative overflow-hidden">
       <GlowEffect intensity={0.3} color="rgba(139, 92, 246, 0.2)" />
+
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          '@id': `${siteConfig.brand.url.replace(/\/$/, '')}/tarification#faq`,
+          mainEntity: faq.map((item) => ({
+            '@type': 'Question',
+            name: item.question,
+            acceptedAnswer: { '@type': 'Answer', text: item.answer },
+          })),
+        }}
+      />
 
       <div className="container mx-auto max-w-7xl relative z-10">
         {/* Hero */}
@@ -336,6 +374,39 @@ export default function Tarification() {
                     </p>
                   </div>
                 </motion.div>
+              ))}
+            </div>
+          </div>
+        </ScrollReveal>
+
+        {/* FAQ — visible et reprise en JSON-LD FAQPage */}
+        <ScrollReveal>
+          <div className="mb-20">
+            <h2 className="text-2xl md:text-4xl font-light tracking-tight text-center mb-3">
+              Questions fréquentes
+            </h2>
+            <p className="text-sm md:text-base text-white/60 font-light text-center max-w-2xl mx-auto mb-10">
+              Les réponses aux questions les plus posées avant de démarrer.
+            </p>
+            <div className="max-w-3xl mx-auto space-y-3">
+              {faq.map((item) => (
+                <details
+                  key={item.question}
+                  className="group p-5 rounded-2xl bg-white/[0.03] border border-white/10 open:border-white/20"
+                >
+                  <summary className="cursor-pointer list-none text-sm md:text-base font-light text-white/90 flex items-start justify-between gap-4">
+                    {item.question}
+                    <span
+                      className="text-[#60a5fa] transition-transform group-open:rotate-45"
+                      aria-hidden="true"
+                    >
+                      +
+                    </span>
+                  </summary>
+                  <p className="mt-4 text-sm text-white/60 font-light leading-relaxed">
+                    {item.answer}
+                  </p>
+                </details>
               ))}
             </div>
           </div>

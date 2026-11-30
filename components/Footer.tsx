@@ -15,6 +15,7 @@ export default function Footer() {
     { href: '/tarification', label: 'Tarifs' },
     { href: '/devis', label: 'Simuler un devis' },
     { href: '/portfolio', label: 'Portfolio' },
+    { href: '/blog', label: 'Blog' },
     { href: '/exemples', label: 'Exemples' },
     { href: '/contact', label: 'Contact' },
   ]

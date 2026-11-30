@@ -77,17 +77,19 @@ export default function Hero3D() {
     const prevOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
 
-    const tHold = window.setTimeout(() => setLogoVisible(false), 2600)
+    // Timings resserrés : au-delà de 2,5 s le LCP est dégradé, ce qui
+    // pénalise directement le référencement (Core Web Vitals).
+    const tHold = window.setTimeout(() => setLogoVisible(false), 1400)
     const tReveal = window.setTimeout(() => {
       setPhase('hero')
       setHeroUiState('hero')
       document.body.style.overflow = prevOverflow
       startLenis()
-    }, 3400)
+    }, 2000)
     const tReady = window.setTimeout(() => {
       setPhase('ready')
       setHeroUiState('ready')
-    }, 5000)
+    }, 2600)
 
     const skip = () => {
       window.clearTimeout(tHold)
@@ -172,7 +174,7 @@ export default function Hero3D() {
       setShowCtas(false)
       return
     }
-    const t = window.setTimeout(() => setShowCtas(true), 5000)
+    const t = window.setTimeout(() => setShowCtas(true), 300)
     return () => window.clearTimeout(t)
   }, [showHeroContent])
 
@@ -183,6 +185,9 @@ export default function Hero3D() {
       aria-label="Introduction"
     >
       <div className="sticky top-0 h-screen w-full overflow-hidden">
+        {/* H1 présent dès le HTML serveur : l'animation d'intro ne doit pas
+            masquer le contenu sémantique aux moteurs de recherche. */}
+        <h1 className="sr-only">{siteConfig.seo.homepageH1}</h1>
         <div className="absolute inset-0 overflow-hidden">
           <div className="absolute inset-0 bg-[#07080d]" aria-hidden="true" />
           <div
@@ -232,8 +237,6 @@ export default function Hero3D() {
                 transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
                 className="pointer-events-auto flex flex-col items-center"
               >
-                <h1 className="sr-only">{siteConfig.brand.name}</h1>
-
                 <AnimatePresence>
                   {showCtas && (
                     <motion.div
@@ -329,8 +332,8 @@ export default function Hero3D() {
                   : { opacity: 0, scale: 1.04 }
               }
               transition={{
-                opacity: { duration: logoVisible ? 1.5 : 0.7, ease: [0.22, 1, 0.36, 1] },
-                scale: { duration: logoVisible ? 2.1 : 0.9, ease: [0.22, 1, 0.36, 1] },
+                opacity: { duration: logoVisible ? 0.9 : 0.5, ease: [0.22, 1, 0.36, 1] },
+                scale: { duration: logoVisible ? 1.2 : 0.7, ease: [0.22, 1, 0.36, 1] },
               }}
               className="flex items-center justify-center"
             >

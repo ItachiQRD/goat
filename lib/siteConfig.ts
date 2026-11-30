@@ -14,8 +14,10 @@ export const siteConfig = {
     tagline: 'Sites web modernes et applications sur-mesure',
     description:
       "Développeur full-stack indépendant. Je crée des sites web modernes, rapides et efficaces qui boostent votre visibilité en ligne.",
-    // Domaine Vercel actuel — à remplacer par le domaine custom le jour J
-    url: 'https://goat-lemon-one.vercel.app',
+    // Domaine canonique : surchargeable en production via NEXT_PUBLIC_SITE_URL
+    // (utile pour prévisualiser sur Vercel sans polluer le référencement)
+    domain: 'eq-dev.fr',
+    url: process.env.NEXT_PUBLIC_SITE_URL || 'https://eq-dev.fr',
     logo: '/logo.png',
     logoWithout: '/logowithout.png',
   },
@@ -84,6 +86,10 @@ export const siteConfig = {
     titleTemplate: '%s | EQ DEV',
     defaultDescription:
       "Développeur full-stack indépendant. Sites web, e-commerce, applications. Performance, SEO et design sur-mesure.",
+    // H1 sémantique de la page d'accueil (visible pour les moteurs, masqué
+    // visuellement pour préserver l'animation du hero)
+    homepageH1:
+      'EQ DEV — Développeur web freelance à Reims : sites web, e-commerce et applications sur-mesure',
     keywords: [
       'EQ DEV',
       'développeur web freelance',

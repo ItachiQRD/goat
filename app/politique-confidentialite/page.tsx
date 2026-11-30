@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
   title: 'Politique de confidentialité',
+  alternates: { canonical: '/politique-confidentialite' },
   description:
     "Politique de confidentialité conforme RGPD : données collectées, finalités, durée de conservation, vos droits.",
   robots: { index: true, follow: true },
@@ -170,9 +171,10 @@ export default function PolitiqueConfidentialite() {
       </p>
       <h3>9.2 Cookies de mesure d&apos;audience (avec consentement)</h3>
       <p>
-        <strong>Non utilisés actuellement.</strong> Si un outil d&apos;audience est activé
-        ultérieurement, il ne sera chargé qu&apos;après votre consentement via le bandeau
-        cookies.
+        Google Analytics 4 (Google Ireland Ltd.) peut être utilisé pour mesurer
+        l&apos;audience du site (pages visitées, durée des sessions). Ce service n&apos;est
+        chargé qu&apos;après votre consentement via le bandeau cookies, avec adresse IP
+        anonymisée. Vous pouvez retirer votre consentement à tout moment.
       </p>
       <h3>9.3 Cookies marketing (avec consentement)</h3>
       <p>

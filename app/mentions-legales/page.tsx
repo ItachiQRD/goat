@@ -4,6 +4,7 @@ import { siteConfig } from '@/lib/siteConfig'
 
 export const metadata: Metadata = {
   title: 'Mentions légales',
+  alternates: { canonical: '/mentions-legales' },
   description:
     "Mentions légales du site : éditeur, hébergement, propriété intellectuelle, responsabilités.",
   robots: { index: true, follow: true },
