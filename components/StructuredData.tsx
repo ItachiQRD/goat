@@ -32,18 +32,34 @@ export default function StructuredData() {
         '@type': 'Person',
         '@id': `${baseUrl}/#person`,
         name: legal.ownerName,
+        alternateName: brand.name,
+        legalName: legal.ownerName,
         url: baseUrl,
         jobTitle: 'Développeur web full-stack freelance',
         description: brand.description,
         email: `mailto:${contact.email}`,
         telephone: contact.phone,
         address: postalAddress,
+        areaServed: [
+          { '@type': 'City', name: legal.city },
+          { '@type': 'Country', name: legal.country },
+        ],
+        knowsAbout: [
+          'Création de site internet',
+          'Site vitrine professionnel',
+          'E-commerce',
+          'Développement d’applications web',
+          'Référencement naturel SEO',
+          'Next.js',
+          'React',
+        ],
         sameAs: getActiveSocials().map((social) => social.url),
       },
       {
         '@type': 'ProfessionalService',
         '@id': `${baseUrl}/#business`,
         name: brand.name,
+        legalName: legal.ownerName,
         description: brand.description,
         url: baseUrl,
         email: `mailto:${contact.email}`,
@@ -55,6 +71,44 @@ export default function StructuredData() {
           { '@type': 'Country', name: legal.country },
         ],
         provider: { '@id': `${baseUrl}/#person` },
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: 'Prestations de développement web',
+          itemListElement: [
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Création de site vitrine professionnel',
+                description: 'Sites vitrines rapides, responsive et optimisés pour le référencement.',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Création de boutique en ligne',
+                description: 'E-commerce sur-mesure avec paiement sécurisé et gestion des produits.',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Développement d’applications web sur-mesure',
+                description: 'Outils métier, tableaux de bord et automatisations.',
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Audit et optimisation SEO',
+                description: 'Performance, Core Web Vitals et référencement naturel.',
+              },
+            },
+          ],
+        },
       },
     ],
   }
