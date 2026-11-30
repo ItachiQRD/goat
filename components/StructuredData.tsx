@@ -66,6 +66,20 @@ export default function StructuredData() {
         telephone: contact.phone,
         address: postalAddress,
         priceRange: '€€',
+        openingHoursSpecification: [
+          {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: [
+              'Monday',
+              'Tuesday',
+              'Wednesday',
+              'Thursday',
+              'Friday',
+            ],
+            opens: '09:00',
+            closes: '18:00',
+          },
+        ],
         areaServed: [
           { '@type': 'City', name: legal.city },
           { '@type': 'Country', name: legal.country },

@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import Link from 'next/link'
-import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle } from 'lucide-react'
+import { Mail, Phone, MapPin, Clock, Send, CheckCircle, AlertCircle } from 'lucide-react'
 import { siteConfig, isPlaceholder } from '@/lib/siteConfig'
 import SiteSelect from '@/components/SiteSelect'
 import ScrollReveal from '@/components/ScrollReveal'
@@ -145,6 +145,11 @@ export default function Contact() {
                 icon={<MapPin className="w-5 h-5" />}
                 label="Localisation"
                 value={`${contact.location}${contact.remoteAvailable ? ' · Remote possible' : ''}`}
+              />
+              <ContactCard
+                icon={<Clock className="w-5 h-5" />}
+                label="Horaires"
+                value="Lundi au vendredi · 09:00 – 18:00"
               />
 
               {/* Délai de réponse */}
