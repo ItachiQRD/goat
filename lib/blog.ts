@@ -286,6 +286,129 @@ export const blogPosts: BlogPost[] = [
       { href: '/blog', label: 'Tous les articles' },
     ],
   },
+  {
+    slug: 'site-vitrine-professionnel',
+    title: 'Site vitrine professionnel : ce qu’il faut prévoir avant de se lancer',
+    description:
+      'Pages essentielles, contenus, délais et budget : le guide concret d’un développeur web freelance à Reims pour réussir votre création site internet.',
+    category: 'Site vitrine',
+    date: '2026-11-10',
+    tags: ['site vitrine professionnel', 'création site internet', 'développeur web'],
+    sections: [
+      {
+        heading: 'Les pages qui comptent vraiment',
+        paragraphs: [
+          "Un site vitrine professionnel n'a pas besoin de dizaines de pages. Il lui faut quelques pages claires, rapides et convaincantes : accueil, présentation de l'activité, détail des prestations, réalisations et contact.",
+          "Chaque page doit répondre à une question précise du visiteur : que faites-vous, pour qui, avec quels résultats, et comment vous joindre. C'est cette clarté — plus que le nombre de pages — qui génère des demandes de devis.",
+        ],
+        bullets: [
+          'Accueil : une promesse claire et un appel à l’action visible',
+          'Services : une page par prestation principale, avec ses bénéfices',
+          'Réalisations : des études de courtes, avec contexte et résultat',
+          'Contact : formulaire simple, téléphone et email',
+        ],
+      },
+      {
+        heading: 'Les contenus à préparer en amont',
+        paragraphs: [
+          "Le retard le plus fréquent dans une création site internet vient des contenus : textes non écrits, photos manquantes, coordonnées à confirmer. Préparer ces éléments avant le début du projet réduit sensiblement le délai de livraison.",
+          "Un développeur web peut vous aider à structurer ces contenus, mais la substance doit venir de vous : c'est votre expertise qui fait la différence, pas le design.",
+        ],
+      },
+      {
+        heading: 'Budget et délai : les ordres de grandeur',
+        paragraphs: [
+          "Pour un site vitrine professionnel de 5 à 8 pages, comptez en général entre 1 500 € et 4 000 € et un délai de 4 à 8 semaines. Le prix varie surtout avec le niveau de personnalisation du design, le nombre de langues et les intégrations (formulaire, automate, rendez-vous).",
+          "Prévoir une petite enveloppe annuelle pour le domaine, l'hébergement et la maintenance évite les mauvaises surprises après la mise en ligne.",
+        ],
+      },
+      {
+        heading: 'Ne pas négliger le référencement dès la conception',
+        paragraphs: [
+          "Un site rapide, avec des titres et descriptions bien écrits et des données structurées, part avec un avantage décisif sur Google. Le référencement naturel SEO ne s'ajoute pas à la fin : il se prépare dès la structure du site et le choix des mots-clés.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Combien de pages pour un site vitrine professionnel ?',
+        answer:
+          "Cinq à huit pages suffisent le plus souvent. Mieux vaut quelques pages utiles et bien écrites qu'un site fourni mais peu lisible.",
+      },
+      {
+        question: 'Un développeur web freelance peut-il aussi écrire les textes ?',
+        answer:
+          "Oui, pour la structure et la reformulation. Les informations métier restent les vôtres : ce sont elles qui rendent le site crédible.",
+      },
+    ],
+    related: [
+      { href: '/services#vitrine', label: 'Sites vitrines' },
+      { href: '/devis', label: 'Simuler un devis' },
+      { href: '/blog/cout-creation-site-web-2026', label: 'Combien coûte un site ?' },
+    ],
+  },
+  {
+    slug: 'creation-site-ecommerce',
+    title: 'Création site e-commerce : les étapes clés d’une boutique en ligne',
+    description:
+      'De la conception de boutique en ligne au paiement sécurisé : les étapes d’un projet e-commerce, les pièges à éviter et le budget à prévoir.',
+    category: 'E-commerce',
+    date: '2026-11-20',
+    tags: ['création site e-commerce', 'creation boutique en ligne', 'conception de boutique en ligne'],
+    sections: [
+      {
+        heading: 'Cadrer avant de concevoir',
+        paragraphs: [
+          "Une création site e-commerce commence par une question simple : allez-vous vendre des produits standardisés avec un prix affiché, ou des prestations qui nécessitent un échange ? Dans le second cas, une boutique complète n'est pas forcément le bon outil.",
+          "Une fois le modèle clarifié, il faut lister les contraintes : nombre de références, variantes, gestion des stocks, moyens de paiement, livraison et règlement fiscal.",
+        ],
+        bullets: [
+          'Catalogue : nombre de produits, variantes, photos et fiches à rédiger',
+          'Paiement : carte, PayPal, Apple Pay, échéancier éventuel',
+          'Logistique : livraison, retours, suivi de commande',
+          'Administration : qui met à jour les produits et les prix ?',
+        ],
+      },
+      {
+        heading: 'La conception de boutique en ligne, étape par étape',
+        paragraphs: [
+          "La conception de boutique en ligne suit le même logique qu'un site vitrine, avec une couche transactionnelle en plus : pages produit, panier, tunnel de commande, comptes clients et emails automatiques.",
+          "Le tunnel de commande mérite une attention particulière. Chaque étape supplémentaire augmente le risque d'abandon : un parcours court, clair et rassurant est plus rentable qu'une interface chargée de fonctionnalités.",
+        ],
+      },
+      {
+        heading: 'Les postes qui font varier le budget',
+        paragraphs: [
+          "Une creation boutique en ligne se situe le plus souvent entre 4 000 € et 15 000 €. Les principaux leviers sont le nombre de produits, les intégrations (ERP, CRM, transporteurs), la qualité du design et le niveau d'automatisation.",
+          "L'entretien est un poste à part : fiches produits, prix, stock et suivi des commandes demandent du temps chaque semaine. Il faut le prévoir dès le départ.",
+        ],
+      },
+      {
+        heading: 'Mesurer et améliorer après la mise en ligne',
+        paragraphs: [
+          "Une boutique n'est jamais terminée. Suivre le taux de conversion, les pages quittées et les produits les plus consultés permet d'améliorer progressivement les résultats sans refaire le site.",
+          "Le référencement naturel joue ici aussi un rôle clé : des fiches produit bien rédigées et des URLs propres attirent des visiteurs qualifiés sans coût publicitaire.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: 'Quel est le délai pour lancer une boutique en ligne ?',
+        answer:
+          "En général entre 8 et 16 semaines, selon le nombre de produits et les intégrations nécessaires. La préparation des fiches produits est souvent l'étape la plus longue.",
+      },
+      {
+        question: 'Puis-je commencer avec peu de produits ?',
+        answer:
+          "Oui. Lancer une boutique avec une petite sélection permet de valider le parcours d'achat, puis d'enrichir le catalogue progressivement.",
+      },
+    ],
+    related: [
+      { href: '/services#ecommerce', label: 'E-commerce sur-mesure' },
+      { href: '/devis', label: 'Estimer ma boutique' },
+      { href: '/blog/site-vitrine-ou-ecommerce', label: 'Vitrine ou e-commerce ?' },
+    ],
+  },
 ]
 
 export function getPost(slug: string): BlogPost | undefined {
