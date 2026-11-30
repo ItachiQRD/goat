@@ -4,7 +4,7 @@ export const metadata: Metadata = {
   title: 'Services - Développement web sur-mesure',
   alternates: { canonical: '/services' },
   description:
-    "Sites vitrines, e-commerce, applications web, design UX/UI, SEO, hébergement. Solutions adaptées à tous les budgets.",
+    'Création site internet et développement web sur-mesure : sites vitrines, e-commerce, applications métier, design UX/UI et référencement SEO. Devis gratuit.',
 }
 
 export default function ServicesLayout({ children }: { children: React.ReactNode }) {

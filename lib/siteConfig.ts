@@ -82,14 +82,14 @@ export const siteConfig = {
 
   // ─── SEO ─────────────────────────────────────────────
   seo: {
-    defaultTitle: 'EQ DEV - Développement web sur-mesure',
+    defaultTitle: 'Création site internet & développeur web freelance | EQ DEV',
     titleTemplate: '%s | EQ DEV',
     defaultDescription:
-      "Développeur full-stack indépendant. Sites web, e-commerce, applications. Performance, SEO et design sur-mesure.",
+      'Développeur web à Reims : création site internet, création site web sur-mesure et e-commerce. SEO, performance, design. Devis gratuit, réponse sous 24 h.',
     // H1 sémantique de la page d'accueil (visible pour les moteurs, masqué
     // visuellement pour préserver l'animation du hero)
     homepageH1:
-      'EQ DEV — Développeur web freelance à Reims : sites web, e-commerce et applications sur-mesure',
+      'EQ DEV — Développeur web freelance à Reims : création site internet, e-commerce et applications sur-mesure',
     keywords: [
       'EQ DEV',
       'développeur web freelance',
