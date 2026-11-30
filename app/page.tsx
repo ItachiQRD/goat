@@ -345,10 +345,10 @@ export default function Home() {
                 à condition d’être <span className="text-white font-medium">rapide, beau et clair</span>.
               </p>
               <p className="mt-4 max-w-3xl text-sm md:text-base text-white/55 font-light leading-relaxed">
-                Développeur web indépendant à Reims, j’accompagne les entreprises dans la
-                création de site internet et la création de site web sur-mesure : site
-                vitrine professionnel, e-commerce ou application métier, avec un vrai
-                travail de référencement naturel SEO dès la conception.
+                Mon activité de développeur web à Reims couvre la création site internet,
+                la création site web sur-mesure, le site vitrine professionnel et
+                l’e-commerce, avec un vrai travail de référencement naturel SEO dès la
+                conception.
               </p>
             </div>
           </ScrollReveal>
