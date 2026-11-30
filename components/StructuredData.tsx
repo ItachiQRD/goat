@@ -124,6 +124,19 @@ export default function StructuredData() {
           ],
         },
       },
+      ...siteConfig.reviews.map((review, index) => ({
+        '@type': 'Review',
+        '@id': `${baseUrl}/#review-${index + 1}`,
+        itemReviewed: { '@id': `${baseUrl}/#business` },
+        author: {
+          '@type': 'Person',
+          name: review.author,
+          affiliation: { '@type': 'Organization', name: review.company },
+        },
+        reviewBody: review.quote,
+        inLanguage: 'fr',
+        publisher: { '@id': `${baseUrl}/#person` },
+      })),
     ],
   }
 

@@ -1017,6 +1017,23 @@ export default function Home() {
               ))}
             </div>
           </ScrollReveal>
+
+          {/* Témoignage client */}
+          <ScrollReveal delay={0.5}>
+            <div className="mt-10 md:mt-16 max-w-3xl mx-auto p-6 md:p-9 rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.05] to-white/[0.02]">
+              <span className="text-4xl text-[#60a5fa] leading-none" aria-hidden="true">
+                “
+              </span>
+              <blockquote className="mt-3 text-base md:text-lg text-white/80 font-light leading-relaxed">
+                {siteConfig.reviews[0].quote}
+              </blockquote>
+              <footer className="mt-5 text-sm text-white/50 font-light">
+                <span className="text-white/80">{siteConfig.reviews[0].author}</span>
+                {' — '}
+                {siteConfig.reviews[0].company}
+              </footer>
+            </div>
+          </ScrollReveal>
         </div>
       </RisingSection>
     </div>

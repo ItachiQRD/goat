@@ -80,6 +80,16 @@ export const siteConfig = {
     },
   },
 
+  // ─── TÉMOIGNAGES ────────────────────────────────────
+  reviews: [
+    {
+      author: 'Jamal Bendaoud',
+      company: 'Rozafa',
+      quote:
+        'Je loue la qualité des services de ce développeur. Il m’a réalisé un site propre et très efficace : son référencement, son SEO et sa présentation sont au top. De nombreux clients ont loué ce site et m’ont contacté via le formulaire.',
+    },
+  ],
+
   // ─── SEO ─────────────────────────────────────────────
   seo: {
     defaultTitle: 'Création site internet & développeur web freelance | EQ DEV',
